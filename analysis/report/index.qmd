@@ -160,9 +160,6 @@ notepad on a wooden desk, with a fountain pen resting beside it,
 suggesting an exact, traceable duplicate being
 made.](media/images/ambiance1.jpg){.img-fluid height=3.5in}
 
-*GitHub provides the remote hosting layer that makes
-Git-based collaboration practical for research teams.*
-
 
 # Prerequisites and Setup
 
@@ -407,9 +404,6 @@ latest version is available.
 ![A hand-bound accordion-fold paper file, partially expanded on a
 desk to reveal several distinct dated sections, each tabbed with a
 small colored marker.](media/images/ambiance2.jpg){.img-fluid height=3.5in}
-
-*Establishing a consistent workflow early prevents most
-version control headaches downstream.*
 
 
 # Branching and Merging
@@ -824,9 +818,6 @@ This is irreversible and destroys all project history.
 
 ![UCSD Geisel Library, a landmark of research and
 learning](media/images/ambiance3.jpg){.img-fluid height=3.5in}
-
-*Disciplined version control practices support the same
-rigor that characterizes scholarly research.*
 
 
 # What Did We Learn?
